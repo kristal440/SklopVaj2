@@ -1,3 +1,7 @@
+<?php
+session_start();
+require_once 'includes/funkcije.php';
+?>
 <!DOCTYPE html>
 <html lang="sl">
 <head>
@@ -10,7 +14,6 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
 <div class="container">
     <div class="row">
         <div class="col-12 bg-primary text-white p-3">
