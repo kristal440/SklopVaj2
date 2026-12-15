@@ -10,10 +10,11 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+
 <div class="container">
     <div class="row">
         <div class="col-12 bg-primary text-white p-3">
-            <a href="index.html" class="text-white text-decoration-none fs-4">Baza filmov</a>
+            <a href="index.php" class="text-white text-decoration-none fs-4">Baza filmov</a>
         </div>
     </div>
     <div class="row m-2">
@@ -70,7 +71,6 @@
             Avtor: Žiga Krašovec
         </div>
     </div>
-
 </div>
 </body>
 </html>
