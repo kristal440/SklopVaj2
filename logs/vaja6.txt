@@ -1,0 +1,17 @@
+2026-12-16 | 0b159d9 | dokončano še brisanje in urejanje adminov
+2026-12-16 | 08981d4 | dodan administratorji.php
+2026-12-15 | f31ea82 | prijava in izpis dokončana
+2026-12-15 | 7c3fbe4 | dodana funkcija za branje administratorjev
+2026-12-15 | a9b3993 | prej nisem folderjev preimenoval
+2026-12-15 | 85e39d7 | preimenovani folderji pa prestavljen index.php izven folderja
+2026-12-09 | d562494 | logs
+2026-12-09 | a196df9 | bootstrap dodan in js dokončan
+2026-12-08 | 0e6189c | večino js končano
+2026-12-08 | 67963f4 | malo js napisano pa še html
+2026-12-08 | e9eeeb4 | test
+2026-11-26 | 4960d22 | Clean up duplicate titles in README
+2026-11-26 | 2c95ca0 | vaja.cpp removed
+2026-11-26 | 38697e7 | test2 commit
+2026-11-26 | 9bc9aee | first commit
+2026-11-26 | 24cafc7 | first commit
+2026-11-26 | c457028 | first commit
